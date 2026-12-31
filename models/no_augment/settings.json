@@ -1,0 +1,41 @@
+{
+  "name": "no_augment",
+  "model": "mobilenet",
+  "sources": [
+    "milk",
+    "derm"
+  ],
+  "seed": 42,
+  "weighting": "soft",
+  "no_augment": true,
+  "no_finetune": false,
+  "dropout": 0.4,
+  "learning_rate": 0.001,
+  "finetune_rate": 0.0001,
+  "epochs": 6,
+  "finetune_epochs": 12,
+  "limit": 0,
+  "backbone_weights": "imagenet",
+  "batch_size": 32,
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "scc",
+    "vasc"
+  ],
+  "parameters": 2268232,
+  "minutes": 19.1,
+  "epochs_run": 18,
+  "validation": {
+    "accuracy": 0.8067,
+    "macro_precision": 0.5737,
+    "macro_recall": 0.5814,
+    "macro_f1": 0.5732,
+    "melanoma_recall": 0.4963,
+    "cancer_auc": 0.9657
+  }
+}

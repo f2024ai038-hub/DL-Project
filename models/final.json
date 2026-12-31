@@ -1,0 +1,5 @@
+{
+  "run": "mobilenet",
+  "cancer_threshold": 0.45613276958465576,
+  "ms_per_image": 61.7
+}

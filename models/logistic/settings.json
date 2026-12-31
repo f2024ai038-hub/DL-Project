@@ -1,0 +1,19 @@
+{
+  "name": "logistic",
+  "model": "logistic",
+  "sources": [
+    "milk",
+    "derm"
+  ],
+  "seed": 42,
+  "parameters": 440,
+  "minutes": 0.05,
+  "validation": {
+    "accuracy": 0.4602,
+    "macro_precision": 0.2804,
+    "macro_recall": 0.3603,
+    "macro_f1": 0.2746,
+    "melanoma_recall": 0.4741,
+    "cancer_auc": 0.8422
+  }
+}

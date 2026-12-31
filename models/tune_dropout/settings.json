@@ -1,0 +1,41 @@
+{
+  "name": "tune_dropout",
+  "model": "efficientnet",
+  "sources": [
+    "milk",
+    "derm"
+  ],
+  "seed": 42,
+  "weighting": "soft",
+  "no_augment": false,
+  "no_finetune": false,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "finetune_rate": 0.0001,
+  "epochs": 6,
+  "finetune_epochs": 12,
+  "limit": 0,
+  "backbone_weights": "imagenet",
+  "batch_size": 32,
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "scc",
+    "vasc"
+  ],
+  "parameters": 4059819,
+  "minutes": 35.2,
+  "epochs_run": 18,
+  "validation": {
+    "accuracy": 0.7999,
+    "macro_precision": 0.5347,
+    "macro_recall": 0.5846,
+    "macro_f1": 0.5542,
+    "melanoma_recall": 0.4593,
+    "cancer_auc": 0.9676
+  }
+}
