@@ -1,0 +1,4 @@
+* text=auto
+*.keras binary
+*.npz binary
+*.ipynb text eol=lf

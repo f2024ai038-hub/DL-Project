@@ -1,0 +1,13 @@
+# Large files that download_data.py and src.data make again
+data/images/
+data/cache/
+# Only the final model is shared, the other runs keep their history and settings
+models/**/*.keras
+models/**/*.joblib
+models/**/logs/
+!models/mobilenet/model.keras
+!models/photo_check/model.keras
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
